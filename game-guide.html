@@ -80,12 +80,12 @@
     </ul>
 
     <h2 id="endfield">明日方舟：终末地</h2>
-    <p>下载 <strong>ArknightsEndfieldLaunchBridge v1.1</strong>（<a href="https://cnb.cool/SteamCN-GameLauncher/GameLaunchBridges/-/releases/download/ArknightsEndfield-v1.1/ArknightsEndfieldLaunchBridge_v1.1.exe">CNB 下载 EXE</a> / <a href="https://github.com/Clearlove0923/GameLaunchBridges/releases/download/ArknightsEndfield-v1.1/ArknightsEndfieldLaunchBridge_v1.1.exe">GitHub 下载 EXE</a> / <a href="https://github.com/Clearlove0923/GameLaunchBridges/releases/tag/ArknightsEndfield-v1.1">发布说明</a>）。保持文件名 <code>ArknightsEndfieldLaunchBridge_v1.1.exe</code> 不变，将它放在游戏安装目录内；不要覆盖官方启动器或游戏 EXE。</p>
+    <p>下载 <strong>ArknightsEndfieldLaunchBridge v1.2</strong>（<a href="https://cnb.cool/SteamCN-GameLauncher/GameLaunchBridges/-/releases/download/ArknightsEndfield-v1.2/ArknightsEndfieldLaunchBridge_v1.2.exe">CNB 下载 EXE</a> / <a href="https://github.com/Clearlove0923/GameLaunchBridges/releases/download/ArknightsEndfield-v1.2/ArknightsEndfieldLaunchBridge_v1.2.exe">GitHub 下载 EXE</a> / <a href="https://github.com/Clearlove0923/GameLaunchBridges/releases/tag/ArknightsEndfield-v1.2">发布说明</a>）。保持文件名 <code>ArknightsEndfieldLaunchBridge_v1.2.exe</code> 不变，将它放在游戏安装目录内；不要覆盖官方启动器或游戏 EXE。</p>
     <ul>
       <li>首次使用前，请先通过官方鹰角启动器完成登录和更新。在软件的游戏配置界面，将桥接 EXE 选择为可执行文件；运行时按提示接受 UAC。</li>
       <li>图形模式沿用官方启动器设置；需要 DX11 时在官方启动器勾选对应选项。桥接器不提供独立 DX11/DX12 参数，未勾选时沿用官方默认模式，现有证据不足以确认默认就是 DX12。</li>
-      <li>v1.1 兼容已验证的鹰角 1.7.4.x 与 1.6.x；本机已确认自动启动进入可操作画面。旧 INI 若固定 UiVersionPrefix=1.6.，请改为 1.6.;1.7.4. 或移除该覆盖。未知 UI 版本仍会拒绝触发。</li>
-      <li>等待官方当前会话检查就绪后触发开始；需要登录或更新时恢复官方界面。退出后默认防抖 10 秒再按身份核对清理启动器。Steam 时长、覆盖层、语音和其他渠道未新增验证。</li>
+      <li>v1.2 兼容已验证的鹰角 1.7.4.x 与 1.6.x；本机已确认自动启动进入可操作画面。旧 INI 若固定 UiVersionPrefix=1.6.，请改为 1.6.;1.7.4. 或移除该覆盖。未知 UI 版本仍会拒绝触发。</li>
+      <li>修复冷启动短暂 download_game 误报：等待当前网页会话和检查就绪后触发开始；真正需要登录、下载或更新时恢复官方界面，在就绪超时（默认 300 秒）的剩余时间内继续等待，超时才报错。退出后默认防抖 10 秒再按身份核对清理启动器。Steam 时长、覆盖层、语音和其他渠道未新增验证。</li>
     </ul>
 
     <h2 id="where-winds-meet">燕云十六声</h2>

@@ -6,7 +6,7 @@
   <meta name="description" content="SteamCN-GameLauncher 功能展示：三种启动方式、官方资讯与动态背景、时长统计、截图管理、外观设置及安全更新。">
   <title>功能展示 | SteamCN-GameLauncher</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css?v=20261220220401">
+  <link rel="stylesheet" href="css/style.css?v=20261223220957">
 </head>
 <body>
 
@@ -48,7 +48,8 @@
         <li><a href="#overlay">Steam 游戏内覆盖</a></li>
         <li><a href="#single-copy">只需一份国服本体</a></li>
         <li><a href="#multi-config">支持多个游戏配置</a></li>
-        <li><a href="#one-click">一键更新</a></li>
+        <li><a href="#one-click">Steam 配置更新</a></li>
+        <li><a href="#genshin-preload">原神国服预下载</a></li>
         <li><a href="#software-update">软件自动更新</a></li>
         <li><a href="#auto-fill">根据 AppID 自动填充</a></li>
       </ol>
@@ -64,7 +65,7 @@
         <p>本工具把这些入口收敛进同一个 Steam 库，游戏像普通 Steam 游戏一样列在一起，点谁启动谁。</p>
         <ul>
           <li>国服启动器与 Steam 游戏共用同一个库视图</li>
-          <li>不改动你原有的国服安装目录与更新方式</li>
+          <li>保留原有的国服安装路径和官方更新方式</li>
           <li>Steam 库内按显示名称与图标统一管理</li>
         </ul>
       </div>
@@ -191,18 +192,29 @@
 
     <div class="feature-block" id="one-click">
       <div>
-        <h3>一键更新</h3>
-        <p class="lead">重新获取元数据，尽量沿用现有有效配置。</p>
+        <h3>Steam 配置更新</h3>
+        <p class="lead">集中检查所有「Steam 玩国服」预设，单独修复或批量更新。</p>
       </div>
       <div>
-        <p>已有配置可在预设区域点击「一键更新」，助手会重新获取元数据，并优先沿用当前仍有效的 Depot 和占位 EXE。</p>
+        <p>打开「配置更新」，查看版本落后、占位程序缺失或下载状态异常的原因。点击「一键检测并更新」，确认后可选择「更新并重启 Steam」或「仅更新」。只有预设记录落后时，仅同步记录，无需重启。</p>
         <ul>
           <li>当前候选失效时，只在剩余候选唯一的情况下自动切换</li>
           <li>存在多个有效候选时仍需手动选择后重试，避免按返回顺序误写配置</li>
           <li>内容变化时，原 ACF 会备份到软件安装目录的 <code>backups\&lt;AppID&gt;</code></li>
-          <li>每个 AppID 最多保留最近 2 份备份，最长保留 30 天，内容相同则不产生新备份</li>
+          <li>每个 AppID 最多保留最近 2 份备份，最长保留 60 天，内容相同则不产生新备份</li>
           <li>安装器会为该备份目录设置普通用户写入权限</li>
         </ul>
+      </div>
+    </div>
+
+    <div class="feature-block" id="genshin-preload">
+      <div>
+        <h3>原神国服预下载（实验性）</h3>
+        <p class="lead">在新版开放安装前，提前缓存差分文件。</p>
+      </div>
+      <div>
+        <p>支持 Windows 国服正式版。官方开放适用的预下载后，原神首页会出现独立入口。助手按已安装的语音包计算下载量，确认后才下载，支持暂停、继续和文件校验。</p>
+        <p>正式更新仍需官方启动器安装，可能需要重新下载部分文件。游戏内资源由原神自行更新。<a href="docs.html#genshin-preload">查看使用条件与关闭方法</a></p>
       </div>
     </div>
 

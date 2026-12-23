@@ -6,7 +6,7 @@
   <meta name="description" content="SteamCN-GameLauncher 图文教程：获取软件、填写 AppID、生成 Steam 配置、设置启动命令、处理游戏更新，以及外观和截图管理。">
   <title>使用教程 | SteamCN-GameLauncher</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css?v=20261220220401">
+  <link rel="stylesheet" href="css/style.css?v=20261223220957">
 </head>
 <body>
 
@@ -110,9 +110,10 @@
     <p>鸣潮的 DX11 / DX12、高清材质包等特殊设置，请前往<a href="game-guide.html">游戏适配指南</a>查看对应游戏的操作说明。</p>
 
     <h3 id="update">⑦ 游戏更新后如何处理</h3>
-    <p><strong>情况一：Steam 的「开始游戏」变为「更新」。</strong>Steam 侧数据与国服版本并不同步，Steam 提示更新不代表国服一定有新版本。重新生成刚才的配置文件，按提示替换后重启 Steam。</p>
+    <p><strong>情况一：Steam 的「开始游戏」变为「更新」。</strong>Steam 侧数据与国服版本并不同步，Steam 提示更新不代表国服一定有新版本。进入左侧「配置更新」，查看原因，选择单行更新或「一键检测并更新」。保存游戏进度后可选择「更新并重启 Steam」。</p>
     <p>如果误点 Steam「更新」并开始下载国际服文件，先停止下载。核对安装目录后，卸载误下载的 Steam 游戏并清理对应残留，再重新配置；请确认操作对象，保留原有国服文件。</p>
-    <p><strong>情况二：国服发布新版本。</strong>通过官方启动器更新游戏文件。配置过官方启动器路径后，可使用软件中的「打开游戏启动器」快捷按钮。更新完成后，重新生成配置文件、替换并重启 Steam。</p>
+    <p><strong>情况二：国服发布新版本。</strong>通过官方启动器更新游戏文件。配置过官方启动器路径后，可使用软件中的「打开游戏启动器」快捷按钮。更新完成后，可在「配置更新」检查 Steam 配置是否也需要更新。</p>
+    <p>原神国服支持<a href="docs.html#genshin-preload">差分预下载（实验性）</a>。开放期间可提前缓存文件，正式版发布后仍需通过官方启动器完成安装。</p>
 
     <h2 id="appearance">五、外观设置</h2>
     <p>打开「外观」页面，启用自定义背景并点击「导入图片」。可以导入多张图片、随时切换，并调整不透明度等显示参数。</p>
@@ -127,7 +128,7 @@
     <figure class="tutorial-figure"><a href="assets/tutorial/step-12.jpg" target="_blank" rel="noopener"><img src="assets/tutorial/step-12.jpg" alt="点击更改文件夹后选择自定义截图目录" width="1280" height="724" loading="lazy"></a><figcaption>选择自己的截图文件夹，也可使用显卡工具保存截图的目录。</figcaption></figure>
 
     <h2 id="notes">七、使用说明</h2>
-    <p>本工具通过生成 Steam 用于识别安装状态的 ACF 配置文件，并设置启动命令，将启动目标指向本地游戏；不修改游戏文件或游戏内存数据，也无法启动当前账号尚未入库的 Steam 游戏。</p>
+    <p>本工具通过生成 Steam 用于识别安装状态的 ACF 配置文件，并设置启动命令，将启动目标指向本地游戏；生成 Steam 配置不会修改国服游戏文件或游戏内存数据，也无法启动当前账号尚未入库的 Steam 游戏。</p>
     <p>请支持正版游戏。本工具仅供学习与研究使用，不保证所有游戏、账号与客户端环境下的兼容性或使用结果；使用过程中产生的问题由使用者自行判断与承担。</p>
   </main>
 

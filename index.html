@@ -6,7 +6,7 @@
   <meta name="description" content="SteamCN-GameLauncher：统一管理国服二游，支持三种启动方式、游戏时长统计、截图管理、官方资讯与动态背景。">
   <title>SteamCN-GameLauncher | 国服游戏，也能在 Steam 里统一管理</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css?v=20261220220401">
+  <link rel="stylesheet" href="css/style.css?v=20261223220957">
 </head>
 <body>
 
@@ -33,7 +33,7 @@
     <div class="container">
       <p class="hero-pill"><span class="pill-dot" aria-hidden="true"></span><span>Windows 10 / 11 · x64 · 免费使用</span></p>
       <h1>国服二游，也能在 <em class="hl">Steam</em> 里统一管理</h1>
-      <p class="hero-sub">一份国服游戏本体，统一启动、记录时长、管理截图与查看官方资讯。</p>
+      <p class="hero-sub">统一启动国服游戏、记录时长、管理截图。v3.3.0 新增 Steam 配置批量更新与原神国服预下载（实验性）。</p>
       <div class="hero-actions">
         <a class="btn btn-primary btn-lg" href="#download">下载安装包</a>
         <a class="btn btn-outline btn-lg" href="tutorial.html">看使用教程</a>
@@ -41,7 +41,7 @@
 
       <!-- 版本与体积由 version.json + GitHub API 自动同步（见页面底部脚本） -->
       <div class="hero-stats">
-        <span><b id="statVer">v3.2.1</b><small>当前版本</small></span>
+        <span><b id="statVer">v3.3.0</b><small>当前版本</small></span>
         <span><b id="statSize">139 MB</b><small>安装包体积</small></span>
         <span><b>3 步</b><small>完成接入</small></span>
         <span><b>多款</b><small>国服二游</small></span>
@@ -125,9 +125,9 @@
         </article>
         <article class="card card-icon">
           <span class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 19.5 15 9"/><path d="M16.4 3.2l.9 2.3 2.3.9-2.3.9-.9 2.3-.9-2.3-2.3-.9 2.3-.9z"/><path d="M6 5.6l.5 1.3 1.3.5-1.3.5L6 9.2l-.5-1.3L4.2 7.4l1.3-.5z"/></svg></span>
-          <h3>一键更新与自动填充</h3>
-          <p>填 AppID 自动带出全部字段。</p>
-          <a class="card-link" href="features.html#auto-fill">了解详情</a>
+          <h3>一键更新 Steam 配置</h3>
+          <p>批量检查配置，更新后可重启 Steam。</p>
+          <a class="card-link" href="features.html#one-click">了解详情</a>
         </article>
         <article class="card card-icon">
           <span class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17.5 8.5 12l3.5 3.5 3-3 6 6"/><path d="M3 5.5h18v13H3z"/><circle cx="16.5" cy="9" r="1.5"/></svg></span>
@@ -153,26 +153,26 @@
 
   <section class="section" id="release">
     <div class="container">
-      <h2 class="section-title">v3.1.7 版本亮点</h2>
-      <p class="section-desc">优化首页动画稳定性、内容来源与更新体验。</p>
+      <h2 class="section-title">v3.3.0 版本亮点</h2>
+      <p class="section-desc">在一个页面管理多款游戏的 Steam 配置，提前准备原神国服新版本。</p>
       <div class="grid grid-3">
         <article class="card">
-          <span class="badge">首页动画</span>
-          <h3>切换与循环更稳定</h3>
-          <p>重构动画渲染与帧衔接，减少游戏切换、循环播放和恢复窗口时的抖动、卡顿与画面跳变。</p>
-          <a class="card-link" href="features.html">查看功能</a>
+          <span class="badge">配置更新</span>
+          <h3>批量检测，一次确认</h3>
+          <p>集中查看哪些配置需要更新、哪些只需同步预设。单独处理一款游戏，或批量更新后重启 Steam。</p>
+          <a class="card-link" href="features.html#one-click">查看配置更新</a>
         </article>
         <article class="card">
-          <span class="badge">无限暖暖</span>
-          <h3>内容来源更准确</h3>
-          <p>优先读取官方启动器本机动画，Banner 与资讯继续使用官网数据，缺少素材时保留可靠回退。</p>
-          <a class="card-link" href="docs.html#home-content">了解首页内容</a>
+          <span class="badge">更新保护</span>
+          <h3>写入前备份，退出后复查</h3>
+          <p>准备写入配置时检查重复 AppID 和版本冲突。检测到游戏正在运行时暂缓重启，Steam 退出后复查配置。</p>
+          <a class="card-link" href="docs.html#one-click-update">了解保护机制</a>
         </article>
         <article class="card">
-          <span class="badge">更新体验</span>
-          <h3>更新界面统一布局</h3>
-          <p>更新提示与下载进度采用人物装饰双栏布局，版本说明和下载状态更清晰。</p>
-          <a class="card-link" href="docs.html">查看更新说明</a>
+          <span class="badge">原神国服 · 实验性</span>
+          <h3>提前下载差分资源</h3>
+          <p>官方开放预下载后，按已安装语音计算下载量，支持暂停、继续和校验。正式安装仍由官方启动器完成。</p>
+          <a class="card-link" href="docs.html#genshin-preload">了解预下载条件</a>
         </article>
       </div>
     </div>
@@ -215,7 +215,7 @@
         </a>
         <a class="doc-cell" href="docs.html#one-click-update">
           <span class="doc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13.2 2.4 4.8 13.4h6.1L10 21.6l8.4-11h-6.2z"/></svg></span>
-          <span class="doc-name">游戏配置更新</span>
+          <span class="doc-name">配置更新与原神预下载</span>
         </a>
         <a class="doc-cell" href="docs.html#auto-fill">
           <span class="doc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2 2.6 20h18.8z"/><path d="M12 9.6v4.6M12 17.4v.4"/></svg></span>
@@ -264,12 +264,12 @@
           国内下载（CNB）
         </a>
         <a class="btn btn-outline btn-lg" id="downloadBtn"
-           href="https://github.com/Clearlove0923/SteamCN-GameLauncher/releases/download/v3.2.5/SteamCN-GameLauncher-v3.2.5-win-x64-setup.exe">
+           href="https://github.com/Clearlove0923/SteamCN-GameLauncher/releases/download/v3.3.0/SteamCN-GameLauncher-v3.3.0-win-x64-setup.exe">
           下载安装包（139 MB）
         </a>
       </div>
       <p class="cta-meta">
-        <span id="versionInfo">当前版本 v3.2.5 · 更新于 2026-12-20</span> · Windows 10 / 11 · x64 ·
+        <span id="versionInfo">当前版本 v3.3.0 · 更新于 2026-12-23</span> · Windows 10 / 11 · x64 ·
         <a href="https://github.com/Clearlove0923/SteamCN-GameLauncher/releases" id="changelogLink">更新日志</a>
       </p>
       <p class="cta-meta" id="mirrorPwdLine" style="display:none">

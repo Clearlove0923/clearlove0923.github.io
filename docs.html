@@ -6,7 +6,7 @@
   <meta name="description" content="SteamCN-GameLauncher 文档：系统要求、安装迁移、启动方式、软件更新、游戏配置更新、截图与首页内容说明。">
   <title>文档 | SteamCN-GameLauncher</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css?v=20261220220401">
+  <link rel="stylesheet" href="css/style.css?v=20261223220957">
 </head>
 <body>
 
@@ -43,7 +43,8 @@
         <li><a href="#migration">v3.0.0 老用户迁移</a></li>
         <li><a href="#launch-modes">三种启动方式</a></li>
         <li><a href="#software-update">软件自身更新</a></li>
-        <li><a href="#one-click-update">游戏配置一键更新</a></li>
+        <li><a href="#one-click-update">Steam 配置更新</a></li>
+        <li><a href="#genshin-preload">原神国服预下载</a></li>
         <li><a href="#auto-fill">根据 AppID 自动填充</a></li>
         <li><a href="#home-content">首页内容与缓存</a></li>
         <li><a href="#screenshots">截图管理</a></li>
@@ -84,7 +85,8 @@
     </ul>
 
     <h2 id="one-click-update">游戏配置一键更新是怎么工作的</h2>
-    <p>已有配置可在预设区域点击「一键更新」，助手会重新获取元数据。</p>
+    <p>进入「配置更新」时，助手会读取磁盘上的 Steam 配置（ACF），对比 BuildID、Depot 清单和下载状态，并检查占位程序是否存在。检测过程不会改写配置。选择「详情」可查看每款游戏的判断依据。</p>
+    <p>点击「一键检测并更新」可重新检测并批量处理。遇到重复 AppID 或版本冲突时，请先检查预设。仅助手记录落后时不会重写 ACF。选择「更新并重启 Steam」后，如果检测到已配置的游戏正在运行，助手会暂缓重启。请保存游戏进度，退出游戏后再点击「重启 Steam」。</p>
 
     <h3>候选沿用与切换</h3>
     <ul>
@@ -96,10 +98,15 @@
     <h3>备份策略</h3>
     <ul>
       <li>内容发生变化时，原 ACF 会备份到软件安装目录的 <code>backups\&lt;AppID&gt;</code>。</li>
-      <li>每个 AppID 最多保留<strong>最近 2 份</strong>备份，最长保留 <strong>30 天</strong>。</li>
+      <li>每个 AppID 最多保留<strong>最近 2 份</strong>备份，最长保留 <strong>60 天</strong>。</li>
       <li>内容相同则不产生新的备份。</li>
       <li>安装器会为该目录设置<strong>普通用户写入权限</strong>，避免因权限不足导致备份失败。</li>
     </ul>
+
+    <h2 id="genshin-preload">原神国服预下载（实验性）</h2>
+    <p>请配置 Windows 国服正式版的 YuanShen.exe 和官方启动器路径。打开原神首页后，可从启动菜单选择「检查游戏更新」。只有官方开放预下载且本体为当前正式版时，才会显示「预下载」入口。</p>
+    <p>确认差分文件数量和下载量，再点击「开始预下载」。下载时不要同时使用官方启动器更新。取消后会保留已校验的完整文件。没有适用的差分包或无法识别语音时，请使用官方启动器。</p>
+    <p>正式版上线后，点击「更新游戏」打开官方启动器完成安装。官方启动器可能重新下载文件。遇到问题可在「设置」关闭「游戏更新与预下载」，恢复原启动方式。此开关不影响 Steam 配置更新、助手软件更新和游戏内资源更新。</p>
 
     <h2 id="auto-fill">根据 AppID 自动填充</h2>
     <p>在自定义页面填写 AppID，点击「自动获取游戏信息」，即可通过 steamcmd.net 获取以下信息：</p>
@@ -150,8 +157,8 @@
     </div>
     <ul>
       <li>自动填充功能<strong>不保证生成完整的安装配置</strong>，生成后请自行核对关键字段。</li>
-      <li>DepotID / Manifest 等元数据以 steamcmd.net 的公开数据为准，官方调整后需要重新获取或一键更新。</li>
-      <li>本工具不提供游戏本体下载，也不改动国服客户端的更新机制。</li>
+      <li>配置更新会核对本地 Steam 缓存和远程产品信息。网络不可用或版本冲突时，请稍后重新检测。</li>
+      <li>本工具不提供完整游戏安装包。原神预下载仅缓存差分文件，正式安装由官方启动器完成。</li>
       <li>Steam 覆盖、好友状态等能力取决于所选启动方式以及具体游戏兼容性。</li>
       <li>请在遵守游戏与平台相关用户协议的前提下使用。</li>
     </ul>

@@ -33,7 +33,7 @@
     <div class="container">
       <p class="hero-pill"><span class="pill-dot" aria-hidden="true"></span><span>Windows 10 / 11 · x64 · 免费使用</span></p>
       <h1>国服二游，也能在 <em class="hl">Steam</em> 里统一管理</h1>
-      <p class="hero-sub">统一启动国服游戏、记录时长、管理截图。v3.3.1 新增原神国服自主更新（实验性）。</p>
+      <p class="hero-sub">统一启动国服游戏、记录时长、管理截图。v3.3.2 支持按游戏清理 Steam 下载缓存，还能调整首页动画画质。</p>
       <div class="hero-actions">
         <a class="btn btn-primary btn-lg" href="#download">下载安装包</a>
         <a class="btn btn-outline btn-lg" href="tutorial.html">看使用教程</a>
@@ -41,8 +41,8 @@
 
       <!-- 版本与体积由 version.json + GitHub API 自动同步（见页面底部脚本） -->
       <div class="hero-stats">
-        <span><b id="statVer">v3.3.1</b><small>当前版本</small></span>
-        <span><b id="statSize">139 MB</b><small>安装包体积</small></span>
+        <span><b id="statVer">v3.3.2</b><small>当前版本</small></span>
+        <span><b id="statSize">145 MB</b><small>安装包体积</small></span>
         <span><b>3 步</b><small>完成接入</small></span>
         <span><b>多款</b><small>国服二游</small></span>
       </div>
@@ -153,26 +153,23 @@
 
   <section class="section" id="release">
     <div class="container">
-      <h2 class="section-title">v3.3.1 版本亮点</h2>
-      <p class="section-desc">原神国服自主更新（实验性）支持已安装的 Windows 国服正式版。</p>
+      <h2 class="section-title">v3.3.2 版本亮点</h2>
+      <p class="section-desc">按需清理下载残留，按设备性能选择动画画质。</p>
       <div class="grid grid-3">
         <article class="card">
-          <span class="badge">更新游戏</span>
-          <h3>在助手内下载并安装</h3>
-          <p>官方提供匹配的差分包时，首页会显示「更新游戏」。退出游戏和官方启动器，核对下载量及磁盘空间后即可安装。</p>
-          <a class="card-link" href="tutorial.html">查看使用教程</a>
+          <span class="badge">配置更新</span>
+          <h3>按游戏清理下载缓存</h3>
+          <p>查看缓存占用，单独选择删除文件或复位 ACF 下载状态。复位前自动备份配置，已删除的下载文件无法恢复。</p>
         </article>
         <article class="card">
-          <span class="badge">预下载</span>
-          <h3>复用已下载的资源</h3>
-          <p>提前下载游戏本体和已安装语音的差分包。新版本上线后，助手会校验缓存，补齐缺失或损坏的文件。</p>
-          <a class="card-link" href="features.html#genshin-preload">了解预下载</a>
+          <span class="badge">首页动画</span>
+          <h3>自动调整画质</h3>
+          <p>默认根据播放表现调整分辨率。也可在外观设置中选择画质优先或性能优先。切换游戏时提前加载新画面，资讯栏向左调整。</p>
         </article>
         <article class="card">
-          <span class="badge">安装保护</span>
-          <h3>先校验，再替换</h3>
-          <p>新版文件校验通过后才会替换旧文件。遇到问题可打开官方启动器修复，或在设置中关闭「游戏更新与预下载」。</p>
-          <a class="card-link" href="docs.html#genshin-preload">查看适用条件与限制</a>
+          <span class="badge">视频兼容性</span>
+          <h3>单独更新 FFmpeg</h3>
+          <p>在设置中查看视频工具版本，按需检查并安装更新。自动更新默认关闭，视频转换只在缓存中生成副本。</p>
         </article>
       </div>
     </div>
@@ -264,12 +261,12 @@
           国内下载（CNB）
         </a>
         <a class="btn btn-outline btn-lg" id="downloadBtn"
-           href="https://github.com/Clearlove0923/SteamCN-GameLauncher/releases/download/v3.3.1/SteamCN-GameLauncher-v3.3.1-win-x64-setup.exe">
-          下载安装包（139 MB）
+           href="https://github.com/Clearlove0923/SteamCN-GameLauncher/releases/download/v3.3.2/SteamCN-GameLauncher-v3.3.2-win-x64-setup.exe">
+          下载安装包（145 MB）
         </a>
       </div>
       <p class="cta-meta">
-        <span id="versionInfo">当前版本 v3.3.1 · 更新于 2026-12-24</span> · Windows 10 / 11 · x64 ·
+        <span id="versionInfo">当前版本 v3.3.2 · 更新于 2026-12-24</span> · Windows 10 / 11 · x64 ·
         <a href="https://github.com/Clearlove0923/SteamCN-GameLauncher/releases" id="changelogLink">更新日志</a>
       </p>
       <p class="cta-meta" id="mirrorPwdLine" style="display:none">

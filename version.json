@@ -1,13 +1,13 @@
 {
-  "version": "v3.3.1",
+  "version": "v3.3.2",
   "date": "2026-12-24",
-  "size": "139 MB",
+  "size": "145 MB",
   "repo": "Clearlove0923/SteamCN-GameLauncher",
   "urlPattern": "https://github.com/{repo}/releases/download/{ver}/SteamCN-GameLauncher-{ver}-win-x64-setup.exe",
   "autoLatest": true,
   "windows": {
-    "label": "下载安装包（139 MB）",
-    "url": "https://github.com/Clearlove0923/SteamCN-GameLauncher/releases/download/v3.3.1/SteamCN-GameLauncher-v3.3.1-win-x64-setup.exe"
+    "label": "下载安装包（145 MB）",
+    "url": "https://github.com/Clearlove0923/SteamCN-GameLauncher/releases/download/v3.3.2/SteamCN-GameLauncher-v3.3.2-win-x64-setup.exe"
   },
   "mirror": {
     "label": "国内下载（CNB）",

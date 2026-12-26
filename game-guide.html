@@ -80,12 +80,15 @@
     </ul>
 
     <h2 id="endfield">明日方舟：终末地</h2>
-    <p>下载 <strong>ArknightsEndfieldLaunchBridge v1.3</strong>（<a href="https://cnb.cool/SteamCN-GameLauncher/GameLaunchBridges/-/releases/download/ArknightsEndfield-v1.3/ArknightsEndfieldLaunchBridge_v1.3.exe">CNB 下载 EXE</a> / <a href="https://github.com/Clearlove0923/GameLaunchBridges/releases/download/ArknightsEndfield-v1.3/ArknightsEndfieldLaunchBridge_v1.3.exe">GitHub 下载 EXE</a> / <a href="https://github.com/Clearlove0923/GameLaunchBridges/releases/tag/ArknightsEndfield-v1.3">发布说明</a>）。保持文件名 <code>ArknightsEndfieldLaunchBridge_v1.3.exe</code> 不变，将它放在游戏安装目录内；不要覆盖官方启动器或游戏 EXE。</p>
+    <p>下载 <strong>ArknightsEndfieldLaunchBridge v1.4</strong>（<a href="https://cnb.cool/SteamCN-GameLauncher/GameLaunchBridges/-/releases/download/ArknightsEndfield-v1.4/ArknightsEndfieldLaunchBridge_v1.4.exe">CNB 下载 EXE</a> / <a href="https://github.com/Clearlove0923/GameLaunchBridges/releases/download/ArknightsEndfield-v1.4/ArknightsEndfieldLaunchBridge_v1.4.exe">GitHub 下载 EXE</a> / <a href="https://github.com/Clearlove0923/GameLaunchBridges/releases/tag/ArknightsEndfield-v1.4">发布说明</a>）。保持文件名 <code>ArknightsEndfieldLaunchBridge_v1.4.exe</code> 不变，将它放在 <code>Endfield.exe</code> 旁；不要覆盖官方启动器或游戏 EXE。</p>
     <ul>
       <li>首次使用前，请先通过官方鹰角启动器完成登录和更新。在软件的游戏配置界面，将桥接 EXE 选择为可执行文件；运行时按提示接受 UAC。</li>
+      <li><strong>v1.4 支持同盘分目录安装，不支持跨盘。</strong>桥接器先查找游戏附近的官方入口，找不到时读取同盘鹰角启动器的注册表安装目录，无需移动游戏文件。</li>
+      <li>注册信息缺失或有多个候选时，在桥接 EXE 同级的 <code>ArknightsEndfieldLaunchBridge.ini</code> 中添加 <code>[Paths]</code>，下一行填写 <code>LauncherPath=启动器完整路径</code>，路径应包含 <code>Launcher.exe</code>。含中文请保存为 UTF-16 LE BOM。</li>
+      <li>已用真实注册信息和模拟本体验证分目录路径发现。可用 <code>--validate --no-dialog</code> 检查日志中的 game 和 launcher。分目录实际进游戏、UAC、反作弊及退出尚未复测。</li>
       <li>图形模式沿用官方启动器设置；需要 DX11 时在官方启动器勾选对应选项。桥接器不提供独立 DX11/DX12 参数，未勾选时沿用官方默认模式，现有证据不足以确认默认就是 DX12。</li>
-      <li>v1.3 针对本机鹰角 1.7.4.1704 验证；1.6.x 新按钮日志兼容性尚未复验；本机已确认自动启动进入可操作画面。旧 INI 若固定 UiVersionPrefix=1.6.，请改为 1.6.;1.7.4. 或移除该覆盖。未知 UI 版本仍会拒绝触发。</li>
-      <li>修复冷启动按钮尚禁用时过早点击：等待当前会话网页、检查和官方按钮明确启用后才触发开始；未知/禁用按钮显示 main_button_pending 并继续等待；真正需要登录、下载或更新时恢复官方界面，在就绪超时（默认 300 秒）的剩余时间内继续等待，超时才报错。退出后默认防抖 10 秒再按身份核对清理启动器。Steam 时长、覆盖层、语音和其他渠道未新增验证。</li>
+      <li>v1.3 曾针对本机鹰角 1.7.4.1704 验证；1.6.x 新按钮日志兼容性尚未复验；本机已确认自动启动进入可操作画面。旧 INI 若固定 UiVersionPrefix=1.6.，请改为 1.6.;1.7.4. 或移除该覆盖。未知 UI 版本仍会拒绝触发。</li>
+      <li>沿用冷启动保护，等待当前会话网页、检查和官方按钮明确启用后才触发开始；未知/禁用按钮显示 main_button_pending 并继续等待；真正需要登录、下载或更新时恢复官方界面，在就绪超时（默认 300 秒）的剩余时间内继续等待，超时才报错。退出后默认防抖 10 秒再按身份核对清理启动器。Steam 时长、覆盖层、语音和其他渠道未新增验证。</li>
     </ul>
 
     <h2 id="where-winds-meet">燕云十六声</h2>

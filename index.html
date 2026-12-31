@@ -6,7 +6,7 @@
   <meta name="description" content="SteamCN-GameLauncher：统一管理国服二游，支持三种启动方式、游戏时长统计、截图管理、官方资讯与动态背景。">
   <title>SteamCN-GameLauncher | 国服游戏，也能在 Steam 里统一管理</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css?v=20261225171821">
+  <link rel="stylesheet" href="css/style.css?v=20261231112242">
 </head>
 <body>
 
@@ -33,7 +33,7 @@
     <div class="container">
       <p class="hero-pill"><span class="pill-dot" aria-hidden="true"></span><span>Windows 10 / 11 · x64 · 免费使用</span></p>
       <h1>国服二游，也能在 <em class="hl">Steam</em> 里统一管理</h1>
-      <p class="hero-sub">统一启动国服游戏、记录时长、管理截图。v3.3.3 将程序依赖集中到 app 目录，保留原来的启动入口和用户数据。</p>
+      <p class="hero-sub">统一启动国服游戏、记录时长、管理截图。v3.3.4 新增绝区零国服自主更新与预下载（实验性），支持启动器 CNB 差分更新。</p>
       <div class="hero-actions">
         <a class="btn btn-primary btn-lg" href="#download">下载安装包</a>
         <a class="btn btn-outline btn-lg" href="tutorial.html">看使用教程</a>
@@ -41,8 +41,8 @@
 
       <!-- 版本与体积由 version.json + GitHub API 自动同步（见页面底部脚本） -->
       <div class="hero-stats">
-        <span><b id="statVer">v3.3.3</b><small>当前版本</small></span>
-        <span><b id="statSize">145 MB</b><small>安装包体积</small></span>
+        <span><b id="statVer">v3.3.4</b><small>当前版本</small></span>
+        <span><b id="statSize">142 MB</b><small>安装包体积</small></span>
         <span><b>3 步</b><small>完成接入</small></span>
         <span><b>多款</b><small>国服二游</small></span>
       </div>
@@ -153,23 +153,23 @@
 
   <section class="section" id="release">
     <div class="container">
-      <h2 class="section-title">v3.3.3 版本亮点</h2>
-      <p class="section-desc">安装目录更简洁，升级后自动核对并清理旧版程序文件。原有配置、背景和游戏时长继续保留。</p>
+      <h2 class="section-title">v3.3.4 版本亮点</h2>
+      <p class="section-desc">绝区零国服可在助手内更新，启动器也能复用本地文件，减少下载量。</p>
       <div class="grid grid-3">
         <article class="card">
-          <span class="badge">配置更新</span>
-          <h3>按游戏清理下载缓存</h3>
-          <p>查看缓存占用，单独选择删除文件或复位 ACF 下载状态。复位前自动备份配置，已删除的下载文件无法恢复。</p>
+          <span class="badge">游戏更新</span>
+          <h3>绝区零国服更新与预下载</h3>
+          <p>官方开放预下载后即可提前缓存差分包。正式版上线后，确认下载量与空间再安装。此功能仍在实验阶段。</p>
         </article>
         <article class="card">
-          <span class="badge">首页动画</span>
-          <h3>自动调整画质</h3>
-          <p>默认根据播放表现调整分辨率。也可在外观设置中选择画质优先或性能优先。切换游戏时提前加载新画面，资讯栏向左调整。</p>
+          <span class="badge">启动器更新</span>
+          <h3>CNB 差分更新</h3>
+          <p>从本版升级到后续版本时，若有匹配的差分包，可复用本地文件生成完整更新包，并校验 SHA-256。</p>
         </article>
         <article class="card">
-          <span class="badge">视频兼容性</span>
-          <h3>单独更新 FFmpeg</h3>
-          <p>在设置中查看视频工具版本，按需检查并安装更新。自动更新默认关闭，视频转换只在缓存中生成副本。</p>
+          <span class="badge">下载保护</span>
+          <h3>CNB 限流提示</h3>
+          <p>收到限流响应后停止请求，提示剩余等待时间。可稍后重试，或在设置中手动切换至 GitHub。</p>
         </article>
       </div>
     </div>
@@ -212,7 +212,7 @@
         </a>
         <a class="doc-cell" href="docs.html#one-click-update">
           <span class="doc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13.2 2.4 4.8 13.4h6.1L10 21.6l8.4-11h-6.2z"/></svg></span>
-          <span class="doc-name">Steam 配置与原神更新</span>
+          <span class="doc-name">Steam 配置与游戏更新</span>
         </a>
         <a class="doc-cell" href="docs.html#auto-fill">
           <span class="doc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2 2.6 20h18.8z"/><path d="M12 9.6v4.6M12 17.4v.4"/></svg></span>
@@ -261,12 +261,12 @@
           国内下载（CNB）
         </a>
         <a class="btn btn-outline btn-lg" id="downloadBtn"
-           href="https://github.com/Clearlove0923/SteamCN-GameLauncher/releases/download/v3.3.3/SteamCN-GameLauncher-v3.3.3-win-x64-setup.exe">
-          下载安装包（145 MB）
+           href="https://github.com/Clearlove0923/SteamCN-GameLauncher/releases/download/v3.3.4/SteamCN-GameLauncher-v3.3.4-win-x64-setup.exe">
+          下载安装包（142 MB）
         </a>
       </div>
       <p class="cta-meta">
-        <span id="versionInfo">当前版本 v3.3.3 · 更新于 2026-12-25</span> · Windows 10 / 11 · x64 ·
+        <span id="versionInfo">当前版本 v3.3.4 · 更新于 2026-12-31</span> · Windows 10 / 11 · x64 ·
         <a href="https://github.com/Clearlove0923/SteamCN-GameLauncher/releases" id="changelogLink">更新日志</a>
       </p>
       <p class="cta-meta" id="mirrorPwdLine" style="display:none">

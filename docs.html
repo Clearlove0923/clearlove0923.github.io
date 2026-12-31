@@ -6,7 +6,7 @@
   <meta name="description" content="SteamCN-GameLauncher 文档：系统要求、安装迁移、启动方式、软件更新、游戏配置更新、截图与首页内容说明。">
   <title>文档 | SteamCN-GameLauncher</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css?v=20261231112242">
+  <link rel="stylesheet" href="css/style.css?v=20261231121117">
 </head>
 <body>
 
@@ -78,7 +78,8 @@
     <h2 id="software-update">软件自身更新</h2>
     <p>软件默认使用 CNB 检查与下载正式更新，GitHub 为备用来源；可在设置页切换来源并决定是否接收测试版。</p>
     <ul>
-      <li>发现新版本后先展示完整说明，只有确认后才开始更新。</li>
+      <li>发现新版本后先展示完整说明，选择「立即更新」并成功启动更新程序后，启动器会退出并释放文件。选择「稍后」或取消下载时，启动器保持运行。</li>
+      <li>早期 v3.3.4 不会收到同版本修复提示。请从系统托盘退出启动器，再用官网下载的安装包覆盖安装。如更新时提示文件被占用，也请先退出托盘中的启动器。</li>
       <li>从 v3.3.4 开始，CNB 优先下载匹配的差分包，在本地生成完整更新包并按 <code>SHA256SUMS.txt</code> 校验。无匹配差分或合成失败时下载完整包。</li>
       <li>CNB 返回 429 时停止请求。请按提示等待后重试，或手动切换至 GitHub。服务器未提供有效等待时间时，默认等待 60 秒。</li>
       <li>GitHub 来源继续使用更新器支持的更新流程。</li>
